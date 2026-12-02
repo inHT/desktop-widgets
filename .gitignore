@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 本机存档含课表和备忘录，不进入公开仓库
+小组件/data/state.json
+小组件/data/state.tmp
+小组件/data/error.log
+小组件/data/*.tmp
+
+# 样例课表含真实课程、教室和教师
+参考课表文件.ics
+参考课表图片.jpg
